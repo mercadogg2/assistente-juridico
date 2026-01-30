@@ -1,0 +1,7 @@
+{
+  "name": "Assistente Jurídico Inteligente",
+  "description": "Um chatbot de triagem jurídica avançado para escritórios de advocacia, integrando inteligência artificial para qualificação de leads (Quente, Morno, Frio) conforme o fluxo operacional do escritório.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
